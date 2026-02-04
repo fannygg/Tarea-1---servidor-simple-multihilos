@@ -70,7 +70,7 @@ public class ServidorWebSimple {
                 mensajeParaCliente.writeBytes("HTTP/1.0 404 Not Found\r\n");
                 mensajeParaCliente.writeBytes("Content-Type: text/html\r\n");
                 mensajeParaCliente.writeBytes("Content-Length: " + cuerpoBytes.length + "\r\n");
-                mensajeParaCliente.writeBytes("\r\n");  // fin de encabezados
+                mensajeParaCliente.writeBytes("\r\n"); 
                 mensajeParaCliente.write(cuerpoBytes, 0, cuerpoBytes.length);
 
                 System.out.println("Archivo no encontrado: " + nombreArchivo);
